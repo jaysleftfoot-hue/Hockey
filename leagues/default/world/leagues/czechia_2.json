@@ -1,0 +1,21 @@
+{
+	"name": "Czech Cottage Juniors", "short": "CCJ", "country": "CZE", "kind": "junior",
+	"ages": [15, 20], "level": 40, "games": 40, "playoff_teams": 4,
+	"trophy": "Jar of Homemade Jam",
+	"about": "There are no games on Friday afternoons, because everyone in the country is driving to the cottage. Snacks are schnitzels in bread, wrapped in foil by somebody's mother.",
+	"sponsors": ["Schnitzel in Foil", "Cottage Fence Paint", "Tram Ticket Inspectors' Choir"],
+	"teams": [
+		{ "id": "PIS", "city": "Písek", "name": "Sandpipers", "joke": "the town's name means sand", "primary": "#dda15e", "secondary": "#283618", "arena": "The Sandpit",
+			"about": "The town's name means sand, so this is the only sandpiper that was named twice. Small, quick, and always running along the edge." },
+		{ "id": "ZNO", "city": "Znojmo", "name": "Moles", "joke": "tunnels under the town", "primary": "#588157", "secondary": "#fefae0", "arena": "The Underground",
+			"about": "There are miles of tunnels under the old town, and nobody is sure who has the map. They pop up behind the net when least expected." },
+		{ "id": "MLB", "city": "Mladá Boleslav", "name": "Pistons", "joke": "the car factory town", "primary": "#40916c", "secondary": "#212529", "arena": "Gate Two, After the Shift",
+			"about": "Every family in town has someone at the car factory, so this team is assembled in ninety seconds and comes with floor mats." },
+		{ "id": "TAB", "city": "Tábor", "name": "Wagoneers", "joke": "war wagons", "primary": "#606c38", "secondary": "#f77f00", "arena": "The Tent",
+			"about": "The town's founders beat whole armies by parking their wagons in a circle and refusing to come out. The penalty kill has not been updated since." },
+		{ "id": "JAB", "city": "Jablonec", "name": "Glasscutters", "joke": "glass jewellery", "primary": "#c77dff", "secondary": "#e0e0e0", "arena": "The Bead Box",
+			"about": "The glass beads on half the world's costumes come from here. No other junior team sparkles this much under the lights, or is this hard to vacuum up." },
+		{ "id": "PEL", "city": "Pelhřimov", "name": "Record Breakers", "joke": "the museum of odd records", "primary": "#ef476f", "secondary": "#073b4c", "arena": "Museum of Things People Did",
+			"about": "The town keeps a museum of odd records. The club holds nine of them, including the most people taping one stick and the longest handshake line." }
+	]
+}

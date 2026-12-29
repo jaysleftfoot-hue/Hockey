@@ -1,0 +1,20 @@
+{
+	"title": "Converted works: brick, riveted steel and a factory roof full of windows",
+	"corners": "square",
+	"first_row": 1.9, "first_height": 0.5,
+	"tiers": [
+		{ "rows": 9, "depth": 0.84, "rise": 0.42, "colors": ["primary"], "fill": [0.97, 0.94], "openings": 3, "front": "metal", "front_color": "#3b3f44" },
+		{ "rows": 8, "depth": 0.84, "rise": 0.58, "gap": -0.8, "lift": 3.9, "sides": ["far", "left", "right", "far corners"], "seats": "bench", "colors": ["accent"], "fill": [0.95, 0.88], "front": "metal", "front_color": "#54443a", "columns": true }
+	],
+	"wall": { "material": "brick", "color": "#7f4a3a", "gap": 2.6 },
+	"floor": "#4d4a47",
+	"roof": { "shape": "sawtooth", "height": 19.5, "peak": 4.6, "material": "metal", "color": "#5d6064" },
+	"frames": { "style": "truss", "count": 9, "tall": 2.2, "width": 0.3, "color": "#7a4a34" },
+	"lights": { "color": "#ffe8c2", "columns": 9, "rows": 4, "length": 1.1, "width": 1.1, "drop": 3.8, "power": 6.0 },
+	"scoreboard": { "shape": "cube", "width": 5.4, "height": 3.2, "y": 14.9, "color": "#3a2b24" },
+	"banners": { "count": 12, "width": 1.4, "height": 2.6, "drop": 3.6, "where": "sides" },
+	"boards": { "cap": "primary", "kick": "secondary" },
+	"house_light": 0.33, "ice_light": 0.9, "crowd_light": 0.33, "tint": "#fff0dc",
+	"camera": { "height": 11.6, "back": 28.0 },
+	"outside": { "walls": "brick", "wall_color": "#84503e", "roof_color": "#50565b", "roof_overhang": 0.4, "entrance": "gantry", "windows": "factory", "window_color": "#ffd08c", "columns": 0, "sign": "gantry", "base_height": 1.4, "base_color": "#6d675f" }
+}

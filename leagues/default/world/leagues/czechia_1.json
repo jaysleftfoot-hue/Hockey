@@ -1,0 +1,25 @@
+{
+	"name": "Dumpling League", "short": "DUM", "country": "CZE", "kind": "top",
+	"ages": [18, 40], "level": 58, "games": 52, "playoff_teams": 8,
+	"trophy": "Golden Slipper",
+	"about": "Ten million people and ten million coaches. Everyone takes his shoes off at the door, puts on slippers, and explains what the second line did wrong.",
+	"sponsors": ["Mushroom Picking Excuses s.r.o.", "Slippers for Guests", "Fried Cheese, Every Hour"],
+	"teams": [
+		{ "id": "PRA", "city": "Prague", "name": "Stags", "joke": "stag parties, and an animal", "primary": "#5a189a", "secondary": "#ffd60a", "arena": "The Meeting Point",
+			"about": "Loud, travels in herds of twelve, and is seen every weekend in matching shirts looking for its hotel. The locals moved out to watch from a safe distance." },
+		{ "id": "BRN", "city": "Brno", "name": "Crocodiles", "joke": "the town dragon is a crocodile", "primary": "#386641", "secondary": "#c1121f", "arena": "The Clock Nobody Can Read",
+			"about": "The legendary dragon hanging in the town hall is plainly a crocodile. Do not say this in Brno, and do not ask what time it is either." },
+		{ "id": "PLZ", "city": "Plzeň", "name": "Brewers", "joke": "the home of golden lager", "primary": "#e6a817", "secondary": "#ffffff", "arena": "The Tap Room",
+			"about": "The town that gave the world golden lager and has never been thanked enough. A proper head is three fingers. A proper forecheck is about five." },
+		{ "id": "PAR", "city": "Pardubice", "name": "Steeplechasers", "joke": "a famous horse race, and gingerbread", "primary": "#8d4b1f", "secondary": "#fdf0d5", "arena": "The Decorated Heart",
+			"about": "Home of the hardest horse race in Europe, and of gingerbread that is far too pretty to eat. Both have cost people their teeth." },
+		{ "id": "OLO", "city": "Olomouc", "name": "Skunks", "joke": "the smelly cheese", "primary": "#e9c46a", "secondary": "#6b705c", "arena": "The Well-Aired Arena",
+			"about": "The local cheese is so powerful it has its own museum, with a door. Nobody has gone into the corner with these defencemen twice." },
+		{ "id": "KVA", "city": "Karlovy Vary", "name": "Geysers", "joke": "the hot springs", "primary": "#48bfe3", "secondary": "#f8f9fa", "arena": "Colonnade No. 12",
+			"about": "Guests stroll round with little cups of hot water that tastes of old nails, and pay for it. After three weeks they feel exactly the same, but calmer." },
+		{ "id": "ZLI", "city": "Zlín", "name": "Cobblers", "joke": "the city built by a shoe factory", "primary": "#9e2a2b", "secondary": "#e0cda9", "arena": "The Shoebox",
+			"about": "The whole city was built as a shoe factory, down to the boss's office in a lift. Hard work, good soles, and the coach follows you from floor to floor." },
+		{ "id": "OSV", "city": "Ostrava", "name": "Smelters", "joke": "ironworks", "primary": "#343a40", "secondary": "#f3722c", "arena": "The Blast Furnace",
+			"about": "They turned the ironworks into a concert hall and the coal heap into a lookout. It is still faintly warm, like the dressing room after a loss." }
+	]
+}

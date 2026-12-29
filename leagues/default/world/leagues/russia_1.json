@@ -1,0 +1,29 @@
+{
+	"name": "Eleven Time Zones League", "short": "ETZ", "country": "RUS", "kind": "top",
+	"ages": [18, 40], "level": 62, "games": 54, "playoff_teams": 8,
+	"trophy": "Big Stamp",
+	"about": "Away trips are measured in days and boiled eggs. Every goal needs three signatures and a stamp, and the stamp office closes at two.",
+	"sponsors": ["Dacha Garden Hoses", "Form 27-B Copy Shop", "Sit Down Before a Long Journey Travel"],
+	"teams": [
+		{ "id": "MOS", "city": "Moscow", "name": "Rush", "joke": "rush hour without end", "primary": "#b7094c", "secondary": "#e2e2e2", "arena": "Third Ring Road Palace",
+			"about": "Named after the hour, which begins at seven in the morning and ends in June. The odd-man rush is currently stuck behind a tram." },
+		{ "id": "SPB", "city": "Saint Petersburg", "name": "Bridgemen", "joke": "the bridges open at night", "primary": "#1d4e89", "secondary": "#d4af37", "arena": "The Wrong Bank of the River",
+			"about": "At two in the morning the bridges go up, and whoever is on the other side stays there. The defence works the same hours." },
+		{ "id": "NOV", "city": "Novosibirsk", "name": "Professors", "joke": "the science town in the forest", "primary": "#f1faee", "secondary": "#2a6f97", "arena": "Institute No. 4",
+			"about": "Someone once put thousands of scientists in a forest outside town to see what would happen. This team is the control group." },
+		{ "id": "YEK", "city": "Yekaterinburg", "name": "Frontiersmen", "joke": "one foot in Europe, one in Asia", "primary": "#386641", "secondary": "#f2e8cf", "arena": "Continental Divide Arena",
+			"about": "One skate in Europe, one in Asia, and a photograph of it on everybody's fridge. They like to defend in one and shoot in the other." },
+		{ "id": "CHE", "city": "Chelyabinsk", "name": "Meteors", "joke": "the 2013 meteor, filmed from every car", "primary": "#2d3142", "secondary": "#ef8354", "arena": "The Passenger Seat",
+			"about": "When something unlikely falls from the sky here, forty drivers film it and none of them change the radio station. They have seen everything, from slightly to the left." },
+		{ "id": "TUL", "city": "Tula", "name": "Samovars", "joke": "the tea urn capital", "primary": "#c9184a", "secondary": "#ffd166", "arena": "The Tea Table",
+			"about": "Polished, heavy, and takes an hour to come to the boil. You don't bring your own to Tula. Everyone will tell you so when you arrive with one." },
+		{ "id": "VLA", "city": "Vladivostok", "name": "Sunrise", "joke": "seven time zones ahead of the capital", "primary": "#0f4c5c", "secondary": "#fb8b24", "arena": "Tomorrow Morning Arena",
+			"about": "Seven hours ahead of the capital and nine days away by train. They have already played tonight's game and would rather not spoil it." },
+		{ "id": "OMS", "city": "Omsk", "name": "Boomerangs", "joke": "nobody can leave Omsk", "primary": "#4361ee", "secondary": "#f8f9fa", "arena": "Departures (Closed)",
+			"about": "Do not try to leave Omsk. Every player ever traded from here has been traded back, usually for himself." },
+		{ "id": "SOC", "city": "Sochi", "name": "Palms", "joke": "the beach that held the Winter Games", "primary": "#06a77d", "secondary": "#f6ae2d", "arena": "The Sun Lounger",
+			"about": "They held the Winter Games among the palm trees and saw nothing odd in it. The ice is good until about noon." },
+		{ "id": "YAK", "city": "Yakutsk", "name": "Permafrost", "joke": "houses on stilts over frozen ground", "primary": "#90e0ef", "secondary": "#3c096c", "arena": "The Stilt House",
+			"about": "The buildings stand on legs so that the ground won't melt. At minus fifty nobody opens a window, takes off a hat, or goes to the penalty box voluntarily." }
+	]
+}

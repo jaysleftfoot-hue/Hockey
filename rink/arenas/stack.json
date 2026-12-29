@@ -1,0 +1,22 @@
+{
+	"title": "The stack: four steep decks and two floors of suites piled up over the ice",
+	"corners": "square",
+	"first_row": 2.0, "first_height": 0.5,
+	"tiers": [
+		{ "rows": 9, "depth": 0.84, "rise": 0.38, "colors": ["primary"], "fill": [0.98, 0.95], "openings": 3, "front": "plain", "front_color": "#e3e6e8" },
+		{ "rows": 6, "depth": 0.84, "rise": 0.48, "gap": -0.6, "lift": 4.2, "colors": ["primary"], "fill": [0.96, 0.92], "suites": 2.4, "suite_color": "#ffd9a6", "ribbon": true, "front": "plain", "front_color": "#e3e6e8" },
+		{ "rows": 6, "depth": 0.84, "rise": 0.58, "gap": -1.4, "lift": 4.2, "sides": ["far", "left", "right", "far corners"], "colors": ["secondary"], "fill": [0.95, 0.9], "suites": 2.4, "suite_color": "#ffd9a6", "front": "plain", "front_color": "#e3e6e8" },
+		{ "rows": 7, "depth": 0.84, "rise": 0.62, "gap": -1.4, "lift": 3.6, "sides": ["far", "left", "right", "far corners"], "colors": ["primary"], "fill": [0.93, 0.82], "ribbon": true, "front": "plain", "front_color": "#e3e6e8" }
+	],
+	"wall": { "material": "plain", "color": "#6b747e", "gap": 2.6 },
+	"floor": "#4b4f55",
+	"roof": { "shape": "flat", "height": 32.0, "material": "deck", "color": "#565e68" },
+	"frames": { "style": "truss", "count": 9, "tall": 2.8, "width": 0.24, "color": "#c9cfd6" },
+	"lights": { "color": "#f0f7ff", "columns": 10, "rows": 3, "length": 4.6, "width": 0.4, "drop": 5.0, "power": 5.0 },
+	"scoreboard": { "shape": "cube", "width": 8.0, "height": 4.8, "y": 17.4, "color": "#111419" },
+	"banners": { "count": 12, "width": 1.8, "height": 3.4, "drop": 7.5, "where": "ends" },
+	"boards": { "cap": "primary", "kick": "#f5c518" },
+	"house_light": 0.3, "ice_light": 0.8, "crowd_light": 0.32, "tint": "#eef4ff",
+	"camera": { "height": 11.6, "back": 28.0 },
+	"outside": { "walls": "metal", "wall_color": "#5b6570", "roof_color": "#474e57", "roof_overhang": 0.5, "entrance": "atrium", "windows": "grid", "window_color": "#ffe2b4", "columns": 0, "sign": "screen", "base_height": 0.0, "base_color": "#2f343b" }
+}

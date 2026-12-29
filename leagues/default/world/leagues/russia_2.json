@@ -1,0 +1,25 @@
+{
+	"name": "Russian Thermos Juniors", "short": "RTJ", "country": "RUS", "kind": "junior",
+	"ages": [15, 20], "level": 42, "games": 44, "playoff_teams": 4,
+	"trophy": "Grandmother's Approval",
+	"about": "Forty hours by train, a glass of tea, and a grandmother in the next bunk who thinks the whole team looks thin. Hats are compulsory between the bus and the door.",
+	"sponsors": ["Warm Hat Inspection Service", "Jam From the Dacha", "Compartment No. 6 Snacks"],
+	"teams": [
+		{ "id": "KOS", "city": "Kostroma", "name": "Bull Moose", "joke": "a real moose dairy farm", "primary": "#6f4518", "secondary": "#fefae0", "arena": "The Farm Gate",
+			"about": "There is a real moose farm here, and yes, they milk them. The bulls were not consulted, and play accordingly." },
+		{ "id": "VOL", "city": "Vologda", "name": "Churners", "joke": "famous butter", "primary": "#e9c46a", "secondary": "#386fa4", "arena": "The Butter Dish",
+			"about": "Butter country. They just keep going round and round until the other side has turned solid." },
+		{ "id": "AST", "city": "Astrakhan", "name": "Sturgeons", "joke": "caviar country", "primary": "#3d5467", "secondary": "#d9b45b", "arena": "The Small Tin",
+			"about": "An ancient fish, two metres long, with a century to spare. It has never understood why the visitors only ask about the eggs." },
+		{ "id": "RYA", "city": "Ryazan", "name": "Foragers", "joke": "a saying about mushrooms with eyes", "primary": "#8c6d46", "secondary": "#ffffff", "arena": "The Clearing",
+			"about": "Around here they say the mushrooms have eyes and stare back at you while you eat. It makes for unusually alert penalty killers." },
+		{ "id": "PER", "city": "Perm", "name": "Salt Haulers", "joke": "the salt carriers' nickname and statue", "primary": "#5f0f40", "secondary": "#e0e1dd", "arena": "The Salt Sack",
+			"about": "The old salt carriers had red ears from the sacks, and the town put up a statue to them. It also covers what the coach shouts." },
+		{ "id": "SAM", "city": "Samara", "name": "Boosters", "joke": "rockets, and the parents' club", "primary": "#e85d04", "secondary": "#e5e5e5", "arena": "The Launch Pad",
+			"about": "They build rockets in this town. There is a countdown before every faceoff, and the parents' club is also called the Boosters, which doubles the noise." },
+		{ "id": "IRK", "city": "Irkutsk", "name": "Divers", "joke": "next to the deepest lake on Earth", "primary": "#03396c", "secondary": "#b3cde0", "arena": "The Lakeside",
+			"about": "Next door to the deepest lake on Earth. Rookies are thrown in, and somebody goes to look for them after the first intermission." },
+		{ "id": "KLG", "city": "Kaliningrad", "name": "Castaways", "joke": "cut off from the rest of the map", "primary": "#d68c45", "secondary": "#1d3354", "arena": "The Amber Room Next Door",
+			"about": "Cut off from everybody else on the map, with a beach full of amber. The mosquitoes in the souvenir shop have been here longer than the club." }
+	]
+}

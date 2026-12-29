@@ -1,0 +1,17 @@
+{
+	"about": "How the leagues below and around the main one work. Leave out what you don't want to change. README.md explains it.",
+	"team_size": { "F": 13, "D": 7, "G": 2 },
+	"youngest": 15,
+	"farm_age": 20,
+	"sign_age": 20,
+	"ice_time_matters": 1.0,
+	"free_agents_from_abroad": 6,
+	"history_years": 8,
+	"farm_names": ["Understudies", "Hand-Me-Downs", "Spare Parts", "Call-Ups", "Leftovers", "Backups", "Almosts", "Second Helpings", "Stand-Ins", "Long Drives"],
+	"farm_blurbs": [
+		"The {parent} keep their future here, next to the lost property and a second-best ice machine.",
+		"Founded so that the {parent} would have somewhere to send people who asked about their contract.",
+		"The jerseys are last year's from the {parent}. The hopes are the year before's.",
+		"The bus to the {parent} leaves from outside. Nobody knows when, so everyone sits near the window."
+	]
+}

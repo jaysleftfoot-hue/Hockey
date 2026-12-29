@@ -1,0 +1,21 @@
+{
+	"title": "White sails: a glowing cloth roof held up by masts outside",
+	"corners": "round",
+	"first_row": 2.3, "first_height": 0.5,
+	"tiers": [
+		{ "rows": 10, "depth": 0.88, "rise": 0.38, "colors": ["primary"], "fill": [0.95, 0.9], "openings": 4, "front": "plain", "front_color": "#e6e9e8" },
+		{ "rows": 7, "depth": 0.88, "rise": 0.52, "gap": 0.2, "lift": 2.6, "sides": ["far", "near"], "colors": ["secondary"], "fill": [0.93, 0.82], "ribbon": true, "front": "plain", "front_color": "#e6e9e8" }
+	],
+	"wall": { "material": "plain", "color": "#dfe3e2", "gap": 4.0, "band": "primary" },
+	"resurfacer": false,
+	"floor": "#85898a",
+	"roof": { "shape": "tent", "height": 17.0, "peak": 11.0, "material": "fabric", "color": "#f0f0ea" },
+	"frames": { "style": "beam", "count": 5, "tall": 0.3, "width": 0.22, "color": "#c5cccf" },
+	"lights": { "color": "#f4fbff", "columns": 8, "rows": 3, "length": 2.8, "width": 0.4, "drop": 4.4, "power": 4.6 },
+	"scoreboard": { "shape": "wide", "width": 9.6, "height": 3.6, "y": 15.4, "color": "#dfe4e6" },
+	"banners": { "count": 10, "width": 1.2, "height": 3.2, "drop": 3.4, "where": "ends" },
+	"boards": { "cap": "primary", "kick": "secondary" },
+	"house_light": 0.42, "ice_light": 0.75, "crowd_light": 0.36, "tint": "#f6fbff",
+	"camera": { "height": 11.6, "back": 30.4 },
+	"outside": { "walls": "plain", "wall_color": "#e4e7e6", "roof_color": "#f4f4ef", "roof_overhang": 5.0, "entrance": "sail", "windows": "curtain", "window_color": "#ffe9c4", "columns": 0, "sign": "pylon", "base_height": 0.0, "base_color": "#a9adac" }
+}

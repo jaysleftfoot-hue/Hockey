@@ -1,0 +1,25 @@
+{
+	"name": "Ontario Major Junior League", "short": "OMJ", "country": "CAN", "regions": ["Ontario"], "kind": "junior",
+	"ages": [15, 20], "level": 44, "games": 56, "playoff_teams": 8, "imports": 0.12,
+	"trophy": "Centre of the Universe Cup",
+	"about": "All the scouts live within an hour's drive, which on the highway here means four. The league would like the rest of the country to know it is not showing off.",
+	"sponsors": ["Cottage Country Tarps", "Double Double Trouble Donuts", "Permanent Lane Closure Ltd."],
+	"teams": [
+		{ "id": "TOR", "city": "Toronto", "name": "Cranes", "joke": "condo cranes on every corner", "primary": "#1a3a8f", "secondary": "#f9a826", "arena": "Phase Two Gardens",
+			"about": "The city bird. There are over two hundred of them on the skyline, standing perfectly still above a sign that says ready for move-in three years ago." },
+		{ "id": "OTT", "city": "Ottawa", "name": "Filibusters", "joke": "politicians who won't stop talking", "primary": "#7b1113", "secondary": "#e5e5e5", "arena": "Subcommittee Room B",
+			"about": "Masters of killing a penalty, a clock or an entire afternoon. Every goal goes to review, then to a panel, then to a report nobody has read." },
+		{ "id": "HAM", "city": "Hamilton", "name": "Stokers", "joke": "the steel furnaces", "primary": "#3d3d3d", "secondary": "#ff9f1c", "arena": "The Steel Bridge Rink",
+			"about": "You have seen this city from the bridge, going faster. Players grow up tough here, and are tired of being told how nice the waterfalls are by surprised people." },
+		{ "id": "SUD", "city": "Sudbury", "name": "Nickels", "joke": "the giant five-cent coin", "primary": "#8d99ae", "secondary": "#2b2d42", "arena": "The Coin Return",
+			"about": "Home of the biggest five-cent coin in the world, which is now worth less than the postcard of it. Heavy, dependable, and turns up between the cushions in spring." },
+		{ "id": "LON", "city": "London", "name": "Lamplighters", "joke": "the other London, with its own Thames", "primary": "#4b0082", "secondary": "#c0c0c0", "arena": "Not That One Arena",
+			"about": "It has a Thames, a Covent Garden and a lot of confused parcels. Visiting scouts are politely told that they want the other airport." },
+		{ "id": "WIN", "city": "Windsor", "name": "Knots", "joke": "the tie knot", "primary": "#0b3954", "secondary": "#c81d25", "arena": "The Tunnel Exit",
+			"about": "Tight, neat and right at your throat. The only place in Canada where you look north to see the United States, and nobody can get over it, except by the bridge." },
+		{ "id": "KIT", "city": "Kitchener", "name": "Cleavers", "joke": "it's in the kitchen", "primary": "#343a40", "secondary": "#e63946", "arena": "The Chopping Block",
+			"about": "Sharp, heavy and kept in the second drawer. Local sausage is served by the metre, which is also how they mark out the neutral zone." },
+		{ "id": "BAR", "city": "Barrie", "name": "Gridlock", "joke": "Friday cottage traffic", "primary": "#d00000", "secondary": "#ffba08", "arena": "Northbound Collector Centre",
+			"about": "Every Friday the whole province tries to drive through here to a lake. Nothing gets past them until Sunday night, and then it all goes past at once." }
+	]
+}

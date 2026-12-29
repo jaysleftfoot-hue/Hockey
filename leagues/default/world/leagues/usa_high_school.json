@@ -1,0 +1,25 @@
+{
+	"name": "National High School Hockey League", "short": "NHSH", "country": "USA", "kind": "school",
+	"ages": [15, 18], "level": 34, "games": 28, "playoff_teams": 4,
+	"trophy": "Big Glass Trophy Case",
+	"about": "Practice is at 5:15 in the morning, the bus heater has two settings, and somebody's dad has a few thoughts about the power play. Homework first.",
+	"sponsors": ["Booster Club Bake Sale", "Orthodontics on Main", "Mrs. Lindahl's Bus Company", "Bargain Shin Pads"],
+	"teams": [
+		{ "id": "NAP", "city": "Naperville", "name": "Commuters", "joke": "suburbs and the carpool", "school": "Subdivision East High School", "primary": "#7d8597", "secondary": "#33a1fd", "arena": "The Drop-Off Zone",
+			"about": "Everybody here gets up at five to be somewhere else by eight. Always two orange slices ahead of schedule, and the most feared sound in the league is a sliding minivan door." },
+		{ "id": "EVE", "city": "Eveleth", "name": "Lumber", "joke": "home of a giant hockey stick", "school": "Iron Range Consolidated High School", "primary": "#8d5524", "secondary": "#f1f1f1", "arena": "Mine Pit Ice Arena",
+			"about": "The town put up a hockey stick over thirty metres long and is still waiting for someone to grow into it. The coach says to keep trying the salad bar." },
+		{ "id": "BUF", "city": "Buffalo", "name": "Lake Effect", "joke": "the school is shut again", "school": "Lakeside Central High School", "primary": "#1e4fa3", "secondary": "#ffffff", "arena": "The Closed School",
+			"about": "Undefeated against algebra since November. Home games go ahead only if the radio says the school is shut, so that is most of them." },
+		{ "id": "PLY", "city": "Plymouth", "name": "Rocks", "joke": "the famous rock is tiny", "school": "Harbor Road High School", "primary": "#6c757d", "secondary": "#e07a5f", "arena": "The Railing",
+			"about": "Families drive for hours to see the famous rock, look down at it, and ask where the rest is. The team is small as well, and just as hard to move." },
+		{ "id": "GRR", "city": "Grand Rapids", "name": "Carpenters", "joke": "furniture city, and office chairs", "school": "Furniture City High School", "primary": "#264653", "secondary": "#f4a261", "arena": "Lumbar Support Fieldhouse",
+			"about": "They make the office chairs here, so the kids can spin before they can walk. Good on the pivot and very hard to get out of the slot." },
+		{ "id": "ANO", "city": "Anoka", "name": "Scarecrows", "joke": "Halloween capital of the world", "school": "Ferry Street High School", "primary": "#f77f00", "secondary": "#1b1b1b", "arena": "The Patch",
+			"about": "The Halloween capital of the world plans its parade in April and its power play on the bus. Terrifying in October. A bit soft by the middle of November." },
+		{ "id": "PIT", "city": "Pittsburgh", "name": "Ironworkers", "joke": "four hundred bridges, all under repair", "school": "Steep Hill High School", "primary": "#1c1c1c", "secondary": "#ffb81c", "arena": "Reserved Street Arena",
+			"about": "The city has more than four hundred bridges, and one of them is always closed, on your way here. They built it, they fixed it, and they left a folding chair in your parking spot." },
+		{ "id": "FAR", "city": "Fargo", "name": "Threshers", "joke": "wheat country, and hot dish", "school": "Northern Plains High School", "primary": "#9b2226", "secondary": "#e9d8a6", "arena": "The Cafeteria",
+			"about": "Raised on wheat, wind and hot dish covered in potato bits. They will flatten you along the boards, help you up, and ask how your mother is doing." }
+	]
+}

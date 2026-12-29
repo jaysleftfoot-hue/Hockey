@@ -1,0 +1,21 @@
+{
+	"name": "Slovak Sheep Cheese League", "short": "SSC", "country": "SVK", "kind": "top",
+	"ages": [18, 40], "level": 53, "games": 50, "playoff_teams": 4,
+	"trophy": "Shepherd's Axe",
+	"about": "Not the same country as Slovenia, and there is a department that forwards the post. Small league, big mountains, and a second helping you did not ask for.",
+	"sponsors": ["Definitely Not Slovenia Tours", "Uncle's Workshop, Fixes Anything", "Cottage With a View s.r.o."],
+	"teams": [
+		{ "id": "BRA", "city": "Bratislava", "name": "Turrets", "joke": "the castle looks like an upturned table", "primary": "#1b4965", "secondary": "#e63946", "arena": "The Upturned Table",
+			"about": "From below, the castle looks like a table with its legs in the air. The players will tell you who turned it over, and what the referee had just called." },
+		{ "id": "KSC", "city": "Košice", "name": "Marathoners", "joke": "the oldest marathon in Europe", "primary": "#f2b705", "secondary": "#1d3557", "arena": "Kilometre 42",
+			"about": "Home of the oldest marathon in Europe, and five hours from the capital, which nobody there has ever checked. They like it best in the fourth overtime." },
+		{ "id": "POP", "city": "Poprad", "name": "Rescuers", "joke": "tourists in sandals on the mountains", "primary": "#d00000", "secondary": "#f8f9fa", "arena": "Base Camp Arena",
+			"about": "Each weekend they fetch another tourist in sandals from the top of the mountains. They are very calm in their own end and only sigh a little." },
+		{ "id": "NIT", "city": "Nitra", "name": "Nitros", "joke": "the oldest town, the fastest name", "primary": "#5a189a", "secondary": "#80ffdb", "arena": "The Slow Fuse",
+			"about": "The oldest town in the country has the fastest name in the league. It has been about to explode since roughly the year 828." },
+		{ "id": "TRE", "city": "Trenčín", "name": "Vandals", "joke": "Roman graffiti on the castle rock", "primary": "#7f5539", "secondary": "#ccd5ae", "arena": "The Castle Rock",
+			"about": "Roman soldiers scratched their names into the cliff here in the year 179. It is a protected monument now. The same thing on the penalty box is a fine." },
+		{ "id": "ZVO", "city": "Zvolen", "name": "Splinters", "joke": "timber country", "primary": "#6b4226", "secondary": "#a7c957", "arena": "The Sawmill",
+			"about": "Timber country. Small, sharp, gets under your skin, and you'll need tweezers and a strong lamp to get rid of them." }
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "Western Canada Junior League", "short": "WCJ", "country": "CAN", "regions": ["West"], "kind": "junior",
+	"ages": [15, 20], "level": 43, "games": 56, "playoff_teams": 8, "imports": 0.12,
+	"trophy": "Frozen Thermos",
+	"about": "Four provinces, two time zones and one very long winter. Players learn hockey, patience, and which rink has the good fries.",
+	"sponsors": ["Keith's Truck and Also Keith's Trailer", "Billet Mom Casserole Co.", "Gravel Road Windshields"],
+	"teams": [
+		{ "id": "NAN", "city": "Nanaimo", "name": "Barkeeps", "joke": "the dessert bar", "primary": "#5c3d2e", "secondary": "#f7e27e", "arena": "The Baking Tray",
+			"about": "Three layers, no baking, and enough sugar for overtime. Everyone's grandmother has the original recipe and all of them are different." },
+		{ "id": "VAN", "city": "Vancouver", "name": "Longshoremen", "joke": "the port, and the rents", "primary": "#1b6ca8", "secondary": "#9be564", "arena": "Basement Suite Place",
+			"about": "They load half the country's freight by day and share a one-bedroom with a view of a nicer building by night. They defend their own end fiercely, knowing they will never own it." },
+		{ "id": "CGY", "city": "Calgary", "name": "Flapjacks", "joke": "free pancake breakfasts", "primary": "#c1272d", "secondary": "#e3c08d", "arena": "The Griddle",
+			"about": "For ten days every July the whole city eats free pancakes off paper plates in parking lots. This team is also flat, warm and best early in the day." },
+		{ "id": "EDM", "city": "Edmonton", "name": "Refiners", "joke": "refineries, and the giant mall", "primary": "#1d3557", "secondary": "#f3722c", "arena": "Level Two, By the Fountain",
+			"about": "A tough refinery town whose great landmark is still a mall. Prospects go steadily up here, provided they keep right and hold the handrail." },
+		{ "id": "RED", "city": "Red Deer", "name": "Truckers", "joke": "halfway stop on the highway", "primary": "#a61e4d", "secondary": "#dee2e6", "arena": "Exit 394",
+			"about": "Exactly halfway between two places people are trying to get to. In, fuelled, changed and out in under forty seconds, like everyone who has ever been to town." },
+		{ "id": "MED", "city": "Medicine Hat", "name": "Tricks", "joke": "read the whole name aloud", "primary": "#212529", "secondary": "#e85d04", "arena": "The Top Hat",
+			"about": "Read the name on the front of the jersey out loud. The fans throw caps on the ice after one goal, because it says so on the sign." },
+		{ "id": "WPG", "city": "Winnipeg", "name": "Mosquitoes", "joke": "the other local season", "primary": "#4a4e69", "secondary": "#d00000", "arena": "The Standing Water",
+			"about": "Winnipeg has two seasons, frozen and bitten. This team is small, loud and all over you, and there are always more of them on the bench." },
+		{ "id": "MOO", "city": "Moose Jaw", "name": "Droppers", "joke": "jaw-droppers", "primary": "#7f5539", "secondary": "#80b918", "arena": "The Chin Strap",
+			"about": "Truly jaw-dropping, though that is partly how the sign is spaced. The big moose at the edge of town was once made taller to win an argument with Norway." }
+	]
+}

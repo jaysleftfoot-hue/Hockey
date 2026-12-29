@@ -1,0 +1,25 @@
+{
+	"name": "Ordnung League", "short": "ORD", "country": "GER", "kind": "top",
+	"ages": [18, 40], "level": 57, "games": 52, "playoff_teams": 8,
+	"trophy": "Laminated Certificate",
+	"about": "Every rule has a number, and every fan knows it. Goals must be registered at the office within fourteen days. Cash only.",
+	"sponsors": ["Deposit Bottle Return", "Form A38 Express", "Tilted Window Supplies GmbH"],
+	"teams": [
+		{ "id": "BLN", "city": "Berlin", "name": "Night Owls", "joke": "clubs that never close, and a very late airport", "primary": "#1b1b1e", "secondary": "#f02d3a", "arena": "Terminal Arena",
+			"about": "The clubs here open on Friday and close on Monday, and the airport came nine years late. Nobody has ever seen this team at a morning skate." },
+		{ "id": "MUN", "city": "Munich", "name": "Steins", "joke": "the beer festival", "primary": "#0077c8", "secondary": "#ffffff", "arena": "The Long Table",
+			"about": "One litre each, heavy enough to be a weapon, and carried ten at a time by people half your size. For two weeks a year nobody can find the coach." },
+		{ "id": "HHG", "city": "Hamburg", "name": "Harbourmasters", "joke": "the port", "primary": "#b5651d", "secondary": "#ffd23f", "arena": "The Harbour Grill",
+			"about": "Nothing gets in or out of this port without a stamp, and that includes the neutral zone. Home games come with rain, a ship's horn and fish in a bun." },
+		{ "id": "KOL", "city": "Cologne", "name": "Splash", "joke": "eau de Cologne", "primary": "#1c7c54", "secondary": "#d4af37", "arena": "The Eternal Scaffold",
+			"about": "The city invented smelling nice. A few drops behind the ears before a game, and by the third period nobody can stand near them." },
+		{ "id": "STU", "city": "Stuttgart", "name": "Sweepers", "joke": "the stair-sweeping timetable", "primary": "#ffb703", "secondary": "#1b1b1b", "arena": "The Clean Stairwell",
+			"about": "In this city your neighbours have a timetable for when you sweep the stairs. The crease is spotless, and so is the ice behind the other bench." },
+		{ "id": "DUS", "city": "Düsseldorf", "name": "Cartwheelers", "joke": "children do cartwheels for coins, and fashion", "primary": "#495057", "secondary": "#e85d75", "arena": "The Boulevard",
+			"about": "Children here have turned cartwheels for coins for centuries, and the forwards still do when touched. They lost to Cologne once, and the invoice is still in dispute." },
+		{ "id": "BIE", "city": "Bielefeld", "name": "Phantoms", "joke": "the city that \"doesn't exist\"", "primary": "#e9ecef", "secondary": "#6c757d", "arena": "Venue Not Found",
+			"about": "It is a well-known fact that Bielefeld does not exist. This team has a stadium, a record and colours, and every one of its opponents claims to have imagined it." },
+		{ "id": "MNH", "city": "Mannheim", "name": "Chessmen", "joke": "a centre of numbered blocks", "primary": "#264653", "secondary": "#e9c46a", "arena": "Block Q7, 12",
+			"about": "The centre has no street names, just a grid like a chessboard. The power play is called B4, the penalty kill is C6, and visitors are found by the police." }
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "Punctual League", "short": "PUN", "country": "SUI", "kind": "top",
+	"ages": [18, 40], "level": 60, "games": 52, "playoff_teams": 8,
+	"trophy": "Cup of 11:59 and 60 Seconds",
+	"about": "The puck drops at 19:45:00. The coffee costs nine francs, the trains wait outside, and any change to the offside rule goes to a national vote.",
+	"sponsors": ["Quiet Hours Enforcement", "Laundry Room Schedule AG", "Neutral Paint, All Greys"],
+	"teams": [
+		{ "id": "ZUR", "city": "Zürich", "name": "Safecrackers", "joke": "bank vaults", "primary": "#1d3557", "secondary": "#d4af37", "arena": "Safe Deposit Hall",
+			"about": "Very hard to get into, and nobody will say what is inside. The club cannot confirm the score, or that you were at the game." },
+		{ "id": "GEN", "city": "Geneva", "name": "Peacekeepers", "joke": "treaties and meetings", "primary": "#4ea8de", "secondary": "#ffffff", "arena": "Conference Room 7",
+			"about": "They have a rule for everything, in six languages, and a lunch about it afterwards. Fights are allowed only after a joint statement." },
+		{ "id": "BER", "city": "Bern", "name": "Bear Keepers", "joke": "the bears in the middle of town", "primary": "#ba181b", "secondary": "#ffba08", "arena": "The Bear Pit",
+			"about": "They have kept bears in the middle of town for centuries, and it is still the least dangerous part of the forecheck. Everything takes a little longer here, the bears included." },
+		{ "id": "BAS", "city": "Basel", "name": "Alchemists", "joke": "the pharma industry", "primary": "#ef233c", "secondary": "#edf2f4", "arena": "The Small Print",
+			"about": "The home of big pharma. May cause drowsiness, dizziness and a two-goal lead. Ask your coach before you play them." },
+		{ "id": "DAV", "city": "Davos", "name": "Delegates", "joke": "the week of important people", "primary": "#003566", "secondary": "#caf0f8", "arena": "The Panel Discussion",
+			"about": "For one week a year, the most powerful people in the world come up here to agree that something should be done. Then the ice is free again." },
+		{ "id": "LUG", "city": "Lugano", "name": "Lizards", "joke": "the sunny, relaxed Italian side", "primary": "#2a9d8f", "secondary": "#e76f51", "arena": "The Terrace",
+			"about": "They lie on a warm wall until the coffee comes, then move faster than anyone expected. Swiss efficiency, with a second plate of risotto." },
+		{ "id": "ZUG", "city": "Zug", "name": "Tycoons", "joke": "companies that are only a mailbox", "primary": "#0077b6", "secondary": "#f1f1f1", "arena": "c/o Arena",
+			"about": "More companies than people, all behind one very wide front door. The roster lists nineteen thousand forwards, and none has ever been seen in person." },
+		{ "id": "BIE", "city": "Biel", "name": "Watchmen", "joke": "watchmaking", "primary": "#212529", "secondary": "#e0a100", "arena": "The Clockwork",
+			"about": "They make the watches here, and nothing gets past them on time. They play to the last tick, then argue in two languages about when that was." }
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"name": "Latvian Pinecone Juniors", "short": "LPJ", "country": "LAT", "kind": "junior",
+	"ages": [15, 20], "level": 36, "games": 36, "playoff_teams": 4,
+	"trophy": "Choir Practice Exemption",
+	"about": "Everybody plays hockey, everybody sings in a choir, and the bus knows four hundred songs with nine verses each. No away game is long enough.",
+	"sponsors": ["Nine More Verses", "Rye Bread to Go", "Pinecone Goalposts"],
+	"teams": [
+		{ "id": "OGR", "city": "Ogre", "name": "Ogres", "joke": "the town is really called Ogre", "primary": "#4f772d", "secondary": "#ecf39e", "arena": "The Swamp, Second Exit",
+			"about": "The town is really called Ogre, and it is really quite nice. Mostly known for knitwear, so the scary jerseys are beautifully made." },
+		{ "id": "JUR", "city": "Jūrmala", "name": "Lifeguards", "joke": "the shallow, chilly beach", "primary": "#f4a261", "secondary": "#219ebc", "arena": "The Changing Cabin",
+			"about": "Thirty kilometres of beach, and you can wade out for half an hour before the sea reaches your knees. The lifeguards have never been needed, but they look terrific." },
+		{ "id": "CES", "city": "Cēsis", "name": "Torchbearers", "joke": "castle visits by lantern", "primary": "#9d0208", "secondary": "#f8f9fa", "arena": "The Dark Staircase",
+			"about": "Visitors to the castle are handed a candle and wished good luck. The team plays without a map as well, but always with somebody holding a light." },
+		{ "id": "KUL", "city": "Kuldīga", "name": "Flying Fish", "joke": "fish jumping the wide waterfall", "primary": "#00b4d8", "secondary": "#f77f00", "arena": "The Widest Waterfall",
+			"about": "They have the widest waterfall in Europe, and it is about as high as a coach. In spring the fish jump over it, which is more than the bus can do." },
+		{ "id": "SIG", "city": "Sigulda", "name": "Canes", "joke": "souvenir walking sticks", "primary": "#8338ec", "secondary": "#ffbe0b", "arena": "The Souvenir Stall",
+			"about": "Painted walking sticks are the town's proudest product. They can hook, trip and slash, and still look good leaning in a hallway." },
+		{ "id": "TAL", "city": "Talsi", "name": "Hillclimbers", "joke": "the town on nine hills", "primary": "#2b9348", "secondary": "#eeef20", "arena": "The Ninth Hill",
+			"about": "The town was built on nine hills in a country that hardly has any. Both ends of the rink are up, whichever way you are going." }
+	]
+}

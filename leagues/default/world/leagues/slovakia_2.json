@@ -1,0 +1,21 @@
+{
+	"name": "Slovak Hiking Trail Juniors", "short": "SHJ", "country": "SVK", "kind": "junior",
+	"ages": [15, 20], "level": 38, "games": 40, "playoff_teams": 4,
+	"trophy": "Summit Stamp",
+	"about": "Summer training is a walk up a mountain with somebody's father, who says that it is just behind the next hill. It has been behind the next hill since 1987.",
+	"sponsors": ["Father's Shortcut Maps", "Poppy Seed Noodles", "One More Jumper"],
+	"teams": [
+		{ "id": "ZIL", "city": "Žilina", "name": "Shepherds", "joke": "sheep, and herding forwards", "primary": "#52796f", "secondary": "#f1faee", "arena": "The Fold",
+			"about": "They herd forwards gently into the corner and close the gate behind them. The dog does video review." },
+		{ "id": "MAR", "city": "Martin", "name": "Martins", "joke": "a town called Martin, and a bird", "primary": "#4a4e69", "secondary": "#f4a261", "arena": "Martin's",
+			"about": "The town is called Martin, a martin is a bird, and four of the players are called Martin. Nobody has managed to get the attention of just one of them." },
+		{ "id": "PIE", "city": "Piešťany", "name": "Mudders", "joke": "the mud spa", "primary": "#5c4033", "secondary": "#a2d2ff", "arena": "The Spa Annex",
+			"about": "People pay good money to be covered in the local mud. The juniors do it for free on the way to practice, and it is still good for the knees." },
+		{ "id": "PRE", "city": "Prešov", "name": "Salters", "joke": "salt mines", "primary": "#e5e5e5", "secondary": "#c1121f", "arena": "The Brine Well",
+			"about": "An old salt mining town. A little of this team is good for you. By the third period your doctor would want a word." },
+		{ "id": "SKA", "city": "Skalica", "name": "Sweeps", "joke": "chimney cake", "primary": "#bc6c25", "secondary": "#fff1e6", "arena": "The Rolling Pin",
+			"about": "Named after the sugary cake that is hollow in the middle. So is the neutral zone, but the crust is excellent." },
+		{ "id": "LEV", "city": "Levice", "name": "Lefties", "joke": "sounds like the word for left", "primary": "#ff4d6d", "secondary": "#1d3557", "arena": "The Left Bank",
+			"about": "The name of the town sounds like the word for left, so everyone turns that way. Easy to defend against, and somehow nobody does." }
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"name": "Lagom League", "short": "LAG", "country": "SWE", "kind": "top",
+	"ages": [18, 40], "level": 61, "games": 52, "playoff_teams": 8,
+	"trophy": "Quite Good Cup",
+	"about": "Lagom means not too much and not too little. Teams that win by more than two are asked to think about how that made the others feel.",
+	"sponsors": ["Cinnamon Bun Tuesday", "Flat Box Furniture, Some Screws Left", "Meeting About the Meeting AB"],
+	"teams": [
+		{ "id": "STO", "city": "Stockholm", "name": "Ferrymen", "joke": "a city on islands, and the queue for a flat", "primary": "#006aa7", "secondary": "#fecc02", "arena": "The Last Ferry",
+			"about": "Fourteen islands, and somebody has to get you home from all of them. Half the team lives on the boat, because the queue for a flat is about as long as a career." },
+		{ "id": "GOT", "city": "Gothenburg", "name": "Wisecrackers", "joke": "the local love of bad puns", "primary": "#1e6091", "secondary": "#ffffff", "arena": "The Punchline",
+			"about": "Everyone on this coast tells terrible puns and waits. The forwards have been known to stop in the slot until someone laughs." },
+		{ "id": "MAL", "city": "Malmö", "name": "Bridge Trolls", "joke": "the long bridge to Denmark", "primary": "#4f772d", "secondary": "#90a4ae", "arena": "Tollbooth Arena",
+			"about": "They live at the end of a very long bridge and charge everyone who crosses it. Half the team commutes from Denmark and is not always understood there either." },
+		{ "id": "KIR", "city": "Kiruna", "name": "Movers", "joke": "the whole town is being moved", "primary": "#8a4b20", "secondary": "#d9e2ec", "arena": "Arena, Forwarding Address Pending",
+			"about": "The mine needed the ground, so the entire town is being carried a few kilometres east. The home rink was last seen on a trailer. Please follow the signs." },
+		{ "id": "GAV", "city": "Gävle", "name": "Scapegoats", "joke": "the giant straw goat", "primary": "#e09f3e", "secondary": "#9e2a2b", "arena": "The Tinderbox",
+			"about": "Each December the city builds a giant straw goat. Each December something happens to it. The goalie knows exactly how it feels." },
+		{ "id": "BOR", "city": "Borås", "name": "Drizzle", "joke": "the rainiest city", "primary": "#577590", "secondary": "#c9d6df", "arena": "The Umbrella Stand",
+			"about": "The rainiest city in the country, though never enough to cancel anything. They don't overwhelm you. They just keep on until you go home." },
+		{ "id": "UME", "city": "Umeå", "name": "Birches", "joke": "the city of birches, dark after lunch", "primary": "#fcbf49", "secondary": "#14213d", "arena": "Four Hours of Daylight Hall",
+			"about": "A city full of birch trees, which bend a long way and then hit you in the face. Sunset in December is right after lunch." },
+		{ "id": "FAL", "city": "Falun", "name": "Redcoats", "joke": "the red paint, in two coats", "primary": "#8b1e1e", "secondary": "#f5f5f5", "arena": "The Little Cottage",
+			"about": "The red paint on every cottage in Sweden comes from the old mine here. These players apply two coats and don't let anything through for seven years." }
+	]
+}

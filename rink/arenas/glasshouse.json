@@ -1,0 +1,22 @@
+{
+	"title": "Lopsided new build: a glass wall at one end, a standing terrace at the other",
+	"corners": "round",
+	"first_row": 2.2, "first_height": 0.5,
+	"tiers": [
+		{ "rows": 7, "depth": 0.86, "rise": 0.38, "sides": ["far", "near"], "colors": ["#c9d2d6"], "fill": [0.95, 0.92], "openings": 2, "front": "plain", "front_color": "#d5dde0" },
+		{ "rows": 9, "depth": 0.86, "rise": 0.56, "gap": -0.4, "lift": 4.6, "sides": ["far"], "colors": ["primary"], "fill": [0.93, 0.82], "suites": 2.2, "suite_color": "#ffe0b0", "ribbon": true, "front": "plain", "front_color": "#d5dde0" },
+		{ "rows": 20, "depth": 0.74, "rise": 0.40, "sides": ["left", "left corners"], "from_ice": true, "seats": "standing", "colors": ["primary"], "fill": [0.99, 0.94], "front": "concrete", "front_color": "#8d9599" }
+	],
+	"wall": { "material": "plain", "color": "#d5dde0", "gap": 3.2, "right": "glass" },
+	"resurfacer": true,
+	"floor": "#6e7579",
+	"roof": { "shape": "slope", "height": 17.5, "peak": 7.0, "material": "deck", "color": "#aeb9bd" },
+	"frames": { "style": "truss", "count": 8, "tall": 1.8, "width": 0.2, "color": "#eef2f3" },
+	"lights": { "color": "#f0f8ff", "columns": 10, "rows": 3, "length": 4.2, "width": 0.35, "drop": 3.0, "power": 5.0 },
+	"scoreboard": { "shape": "cube", "width": 5.6, "height": 3.4, "y": 14.8, "color": "#e4e9eb" },
+	"banners": { "count": 10, "width": 0.9, "height": 3.4, "drop": 2.6, "where": "sides" },
+	"boards": { "cap": "#3a4148", "kick": "secondary" },
+	"house_light": 0.36, "ice_light": 0.8, "crowd_light": 0.34, "tint": "#f0f8ff",
+	"camera": { "height": 11.6, "back": 31.0 },
+	"outside": { "walls": "plain", "wall_color": "#e2e8ea", "roof_color": "#6f7d84", "roof_overhang": 3.2, "entrance": "atrium", "windows": "curtain", "window_color": "#ffe6bd", "columns": 0, "sign": "roof", "base_height": 0.0, "base_color": "#8d9599" }
+}

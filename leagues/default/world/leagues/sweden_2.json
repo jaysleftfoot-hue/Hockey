@@ -1,0 +1,25 @@
+{
+	"name": "Swedish Fika Juniors", "short": "SFJ", "country": "SWE", "kind": "junior",
+	"ages": [15, 20], "level": 42, "games": 44, "playoff_teams": 4,
+	"trophy": "Second Bun",
+	"about": "Three periods and two coffee breaks, although for juniors it is juice. Everybody gets ice time, everybody gets a bun, and everybody helps to clear the table.",
+	"sponsors": ["Lingonberry Everything", "Sensible Rain Trousers", "The Sorting and Recycling Centre"],
+	"teams": [
+		{ "id": "LIN", "city": "Linköping", "name": "Test Pilots", "joke": "the aircraft factory town", "primary": "#495057", "secondary": "#ffd43b", "arena": "Runway Hall",
+			"about": "A town that builds planes and then asks who would like to go first. They have a very fast breakout and, so far, most of the landings." },
+		{ "id": "ORE", "city": "Örebro", "name": "Biscuits", "joke": "old biscuit factory, and a puck", "primary": "#c58940", "secondary": "#5c4033", "arena": "The Tin",
+			"about": "Baked here for generations. In this sport the biscuit belongs in the basket. In this town it belongs in a tin with a picture of the castle on it." },
+		{ "id": "VAX", "city": "Växjö", "name": "Glassbreakers", "joke": "the glassblowing country", "primary": "#2a9d8f", "secondary": "#e9f5f3", "arena": "The Crystal Shelf",
+			"about": "Deep in glassblowing country, where every home has a cabinet nobody may run near. Hockey was introduced to get the kids out of the house." },
+		{ "id": "JON", "city": "Jönköping", "name": "Strikers", "joke": "where safety matches were made", "primary": "#d62828", "secondary": "#fff3b0", "arena": "The Matchbox",
+			"about": "The city that made matches safe. The attack only catches fire against the side of the box, and only when it is dry." },
+		{ "id": "OST", "city": "Östersund", "name": "Serpents", "joke": "the protected lake monster", "primary": "#1b4332", "secondary": "#74c69d", "arena": "Lakeside, Do Not Feed",
+			"about": "There is a monster in the lake, and for years it was protected by county law. Seen about as often as the team's second power play unit." },
+		{ "id": "KAR", "city": "Karlstad", "name": "Sunbirds", "joke": "its symbol is a smiling sun", "primary": "#f9844a", "secondary": "#f9c74f", "arena": "Factor 50 Arena",
+			"about": "The town symbol is a smiling sun, chosen by an optimist. The jerseys are the colour of a Swede on the first warm day in May." },
+		{ "id": "LUN", "city": "Lund", "name": "Sages", "joke": "the old university town", "primary": "#1d3557", "secondary": "#a8dadc", "arena": "The Reading Room",
+			"about": "A university town for over 350 years. They will explain offside to the linesman, with footnotes, and they will be right." },
+		{ "id": "ESK", "city": "Eskilstuna", "name": "Blades", "joke": "a scissors and blade town", "primary": "#adb5bd", "secondary": "#d00000", "arena": "The Safety Drawer",
+			"about": "They have made blades here for centuries. They cut inside, they cut back, and they are always handed over handle first." }
+	]
+}

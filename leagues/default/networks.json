@@ -1,0 +1,42 @@
+{
+	"prime_time_per_week": 4,
+	"networks": [
+		{
+			"id": "faux", "name": "FAUX Sports", "short": "FAUX", "slogan": "Practically live.",
+			"role": "regional", "design": "wedge", "lower_third": "wedge", "mark": "faux",
+			"colors": { "main": "#e0560e", "dark": "#121829", "accent": "#ffc629", "ink": "#ffffff" }
+		},
+		{
+			"id": "xyz", "name": "XYZ Sports", "short": "XYZ", "slogan": "We'll get to the rest.",
+			"role": "regional", "design": "pill", "lower_third": "pill", "mark": "xyz",
+			"colors": { "main": "#16191d", "dark": "#16191d", "accent": "#ffd21f", "ink": "#ffffff" }
+		},
+		{
+			"id": "csb", "name": "CSB Sports", "short": "CSB", "slogan": "Continental Story Broadcasting",
+			"role": "regional", "design": "tiles", "lower_third": "tiles", "mark": "csb",
+			"colors": { "main": "#1546c4", "dark": "#0a1c48", "accent": "#7cd0ff", "ink": "#ffffff" }
+		},
+		{
+			"id": "nbd", "name": "NBD Sports", "short": "NBD", "slogan": "National Broadcasting Division",
+			"role": "regional", "design": "ribbon", "lower_third": "ribbon", "mark": "nbd",
+			"colors": { "main": "#343a44", "dark": "#14161a", "accent": "#74e0b4", "ink": "#ffffff" }
+		},
+		{
+			"id": "yapn", "name": "YAPN", "short": "YAPN", "slogan": "Your All-Sports Programming Network",
+			"role": "prime_time", "design": "stack", "lower_third": "stack", "mark": "yapn",
+			"colors": { "main": "#cc1029", "dark": "#131417", "accent": "#ffc629", "ink": "#ffffff" }
+		},
+		{
+			"id": "boom", "name": "BOOM Sports", "short": "BOOM", "slogan": "Loud on purpose.",
+			"role": "prime_time", "design": "ring", "lower_third": "ring", "mark": "boom",
+			"colors": { "main": "#0b0c0e", "dark": "#0b0c0e", "accent": "#c4ff3a", "ink": "#ffffff" }
+		},
+		{
+			"id": "bsn", "name": "BonSportsNetwork", "short": "BSN", "slogan": "The exclusive home of the BonCup Playoffs",
+			"role": "playoffs", "design": ["bsn_slate", "bsn_rail", "bsn_crest", "bsn_crown"], "mark": "bsn",
+			"lower_third": ["bsn_slate", "bsn_rail", "bsn_crest", "bsn_crown"],
+			"event": "BonCup Playoffs", "final": "BonCup Final",
+			"colors": { "main": "#0d1a38", "dark": "#060b19", "accent": "#e0b95c", "ink": "#f3f7fd" }
+		}
+	]
+}

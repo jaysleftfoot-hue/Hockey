@@ -1,0 +1,21 @@
+{
+	"name": "Midsummer League", "short": "MID", "country": "LAT", "kind": "top",
+	"ages": [18, 40], "level": 50, "games": 48, "playoff_teams": 4,
+	"trophy": "Oak Leaf Wreath",
+	"about": "Two million people, and all of them have a flag, a face to paint and a seat behind your bench. One bronze medal was celebrated with an extra public holiday, and it was the right decision.",
+	"sponsors": ["Mushroom Spot, Location Withheld", "Grey Peas and Bacon", "Song Festival Seat Cushions"],
+	"teams": [
+		{ "id": "RIG", "city": "Riga", "name": "Black Cats", "joke": "the cats on the merchant's roof", "primary": "#1b263b", "secondary": "#ffb703", "arena": "The Turret",
+			"about": "A merchant once put two cats on his roof with their backsides to the neighbours, over an argument. The team faces the visiting bench in the same manner." },
+		{ "id": "DAU", "city": "Daugavpils", "name": "Buckshots", "joke": "the old lead shot factory", "primary": "#6c757d", "secondary": "#9d0208", "arena": "The Lead Works",
+			"about": "They have made lead shot in this town for well over a century. Forty attempts a night, in every direction, and one or two of them go in." },
+		{ "id": "LIE", "city": "Liepāja", "name": "Gusts", "joke": "the city where the wind is born", "primary": "#4ea8de", "secondary": "#e76f51", "arena": "Where the Wind Is Born",
+			"about": "The anthem calls it the city where the wind is born, and it has plenty to say for itself. It never stops blowing, and neither does the captain." },
+		{ "id": "VEN", "city": "Ventspils", "name": "Blue Bulls", "joke": "a real blue breed of cattle", "primary": "#3d5a80", "secondary": "#98c1d9", "arena": "The Tidy Meadow",
+			"about": "There really is a blue breed of cattle on this coast, and it can stand in the rain all day. It is rare, stubborn, and will not be moved from the slot." },
+		{ "id": "JEL", "city": "Jelgava", "name": "Carvers", "joke": "the ice sculpture festival", "primary": "#90e0ef", "secondary": "#e63946", "arena": "The Ice Sculpture",
+			"about": "Each February the town carves palaces out of ice, and each March it watches them go. Beautiful until about the third period." },
+		{ "id": "VAL", "city": "Valmiera", "name": "Showmen", "joke": "a theatre town, and diving", "primary": "#6a040f", "secondary": "#ffd166", "arena": "The Second Act",
+			"about": "A small town with a very serious theatre. No one in the league falls over with more feeling, and the referee gets flowers." }
+	]
+}

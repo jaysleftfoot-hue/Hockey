@@ -1,0 +1,25 @@
+{
+	"name": "Quebec and Atlantic Junior League", "short": "QAJ", "country": "CAN", "regions": ["Quebec", "Atlantic"], "kind": "junior",
+	"ages": [15, 20], "level": 42, "games": 56, "playoff_teams": 8, "imports": 0.12,
+	"trophy": "Detour Cup",
+	"about": "Two languages, three time zones and one working stretch of highway. Scores are high because nobody here thinks a 2-1 game is worth the ferry ticket.",
+	"sponsors": ["Chez Cone, Road Signs", "Fishcake Fridays", "Winter Tire Roulette"],
+	"teams": [
+		{ "id": "MTL", "city": "Montreal", "name": "Roadblocks", "joke": "endless road works", "primary": "#ff6b00", "secondary": "#ffffff", "arena": "The Detour Centre",
+			"about": "Bright orange, everywhere, and nobody remembers what they are guarding. They set up in front of your net in April and are still there in November." },
+		{ "id": "DRU", "city": "Drummondville", "name": "Fryers", "joke": "poutine, and friars", "primary": "#f2c14e", "secondary": "#7a4419", "arena": "The Gravy Boat",
+			"about": "Fresh, squeaky and best before midnight. At least four towns claim to have invented the local dish, and each of them is this team's fiercest rival." },
+		{ "id": "VAL", "city": "Val-d'Or", "name": "Claim Jumpers", "joke": "fool's gold in Gold Valley", "primary": "#b08d2b", "secondary": "#1f2937", "arena": "The Assay Office",
+			"about": "All that glitters. The scouts rush up here every few years, dig like mad, and go home with something shiny that can't backcheck." },
+		{ "id": "SJB", "city": "Saint John", "name": "Riptide", "joke": "the river that runs backwards", "primary": "#0e4d64", "secondary": "#8fd3d0", "arena": "The Viewing Platform",
+			"about": "The river here changes its mind and runs backwards twice a day. The team holds a lead in much the same way." },
+		{ "id": "CHA", "city": "Charlottetown", "name": "Mashers", "joke": "potatoes, and hitting people", "primary": "#a23b1f", "secondary": "#f5e6c8", "arena": "Root Cellar Place",
+			"about": "Potatoes, red dirt, and a bodycheck like a dropped sack of both. The whole island turns up, because the whole island is related to the left winger." },
+		{ "id": "STJ", "city": "St. John's", "name": "Icebergs", "joke": "iceberg alley", "primary": "#1f7a8c", "secondary": "#e1f5fe", "arena": "The Half-Hour Late",
+			"about": "They drift past town every spring, look harmless, and most of each one is under the water. Games start at 7:30, or 7 in the rest of the country, or when the fog lifts." },
+		{ "id": "SYD", "city": "Sydney", "name": "Strays", "joke": "tourists who booked the wrong Sydney", "primary": "#2d6a4f", "secondary": "#ffd60a", "arena": "Lost Baggage Forum",
+			"about": "Every summer somebody books a flight to see the opera house and lands here in shorts. The town takes them in, feeds them, and hands them a stick." },
+		{ "id": "LEV", "city": "Lévis", "name": "Lookouts", "joke": "the best view is of the other city", "primary": "#283d8f", "secondary": "#f1c40f", "arena": "The Good Side of the River",
+			"about": "The best view in the province, which is of the other city. The club photo, the brochure and the season tickets all show Quebec across the water." }
+	]
+}

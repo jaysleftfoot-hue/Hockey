@@ -1,0 +1,25 @@
+{
+	"name": "Sauna League", "short": "SAU", "country": "FIN", "kind": "top",
+	"ages": [18, 40], "level": 59, "games": 52, "playoff_teams": 8,
+	"trophy": "Silent Nod",
+	"about": "The happiest country in the world, though you would have to ask, and please don't. Post-game interviews are among the shortest in sport.",
+	"sponsors": ["Rubber Boot Warehouse", "Salty Licorice, No Refunds", "Ice Hole Supply Oy"],
+	"teams": [
+		{ "id": "HEL", "city": "Helsinki", "name": "Lone Wolves", "joke": "personal space", "primary": "#003580", "secondary": "#f1f3f5", "arena": "The Empty Seat Between Us",
+			"about": "They keep two metres from the nearest player at all times, which makes for excellent spacing and no goal celebrations. The fans agree, quietly, from separate benches." },
+		{ "id": "TAM", "city": "Tampere", "name": "Steamers", "joke": "sauna capital", "primary": "#6a040f", "secondary": "#dee2e6", "arena": "The Top Bench",
+			"about": "The sauna capital of the world. The building is kept at eighty degrees, and whoever leaves first has lost." },
+		{ "id": "TUR", "city": "Turku", "name": "Old Guard", "joke": "no longer the capital since 1812", "primary": "#22333b", "secondary": "#eae0d5", "arena": "The Former Capital",
+			"about": "Turku was the capital until 1812. It is fine about it. It has not mentioned it since this morning." },
+		{ "id": "OUL", "city": "Oulu", "name": "Rockers", "joke": "the air guitar world championships", "primary": "#7209b7", "secondary": "#f72585", "arena": "The Unplugged",
+			"about": "Hosts a yearly world championship in playing nothing, beautifully. Stickhandling here is judged on feeling, and a puck is optional." },
+		{ "id": "LAH", "city": "Lahti", "name": "Leapers", "joke": "ski jumping", "primary": "#0077b6", "secondary": "#ffb4a2", "arena": "The Landing Area",
+			"about": "The skyline is three ski jumps. Everybody in town has stood at the top once and remembered something they had to do at home." },
+		{ "id": "ROV", "city": "Rovaniemi", "name": "Sleighers", "joke": "reindeer, sleighs and the polar night", "primary": "#9d0208", "secondary": "#e9edc9", "arena": "The Workshop",
+			"about": "In a town with a famous December employer, the staff are small, tireless and out of contract on the 26th. The sun is not expected before the playoffs." },
+		{ "id": "KUO", "city": "Kuopio", "name": "Pikes", "joke": "fish baked inside a loaf", "primary": "#a47148", "secondary": "#2b2d42", "arena": "The Rye Oven",
+			"about": "The local dish is a whole lot of small fish baked inside a loaf. It looks like bread, weighs like a brick, and is served to visitors as a test." },
+		{ "id": "POR", "city": "Pori", "name": "Jazzmen", "joke": "the jazz festival", "primary": "#111827", "secondary": "#e0a100", "arena": "The Smoky Corner",
+			"about": "Every July the town fills up with jazz. It explains the forwards, who all take a solo, and the defence, which comes in when it feels right." }
+	]
+}

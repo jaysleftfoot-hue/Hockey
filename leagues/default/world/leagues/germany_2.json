@@ -1,0 +1,21 @@
+{
+	"name": "German Bread Roll Juniors", "short": "GBJ", "country": "GER", "kind": "junior",
+	"ages": [15, 20], "level": 39, "games": 40, "playoff_teams": 4,
+	"trophy": "Swimming Badge in Gold",
+	"about": "Airing out the dressing room is part of practice in every season. Substitutions go through the club secretary, who has had the same stamp since 1974.",
+	"sponsors": ["Bread Rolls on Sunday", "The Club Bylaws, Third Edition", "Rain Jackets for the Whole Family"],
+	"teams": [
+		{ "id": "BRE", "city": "Bremen", "name": "Roosters", "joke": "the town musicians", "primary": "#2f6690", "secondary": "#ffb627", "arena": "The Pyramid",
+			"about": "A donkey, a dog, a cat and a rooster set out for this town and never got here. The rooster stood on top, so he got the team." },
+		{ "id": "HAM", "city": "Hamelin", "name": "Rats", "joke": "the rats and the piper", "primary": "#5e6472", "secondary": "#c9184a", "arena": "The Riverbank",
+			"about": "They fill the building, they eat everything, and there is only one known way of getting them to leave. Recorders are not allowed in the stands." },
+		{ "id": "AUG", "city": "Augsburg", "name": "Puppeteers", "joke": "the marionette theatre", "primary": "#9b2226", "secondary": "#94d2bd", "arena": "The Wooden Stage",
+			"about": "Every child in the country has seen this town's marionettes. Someone up in the rafters is pulling the strings, and the left defenceman is a bit tangled." },
+		{ "id": "ULM", "city": "Ulm", "name": "Twisters", "joke": "the tongue twister", "primary": "#7b2cbf", "secondary": "#ffea00", "arena": "In, Um und Um Ulm",
+			"about": "Known for a tongue twister, which the announcer has to say before every faceoff. Most games here finish after eleven." },
+		{ "id": "FRE", "city": "Freiburg", "name": "Foresters", "joke": "the Black Forest, and little streams", "primary": "#80b918", "secondary": "#0077b6", "arena": "The Little Canal",
+			"about": "The Black Forest starts at the last tram stop. Tiny streams run along the streets, just the size of a tourist's foot, and everybody came by bicycle." },
+		{ "id": "WUP", "city": "Wuppertal", "name": "Elephants", "joke": "the elephant that jumped off the train", "primary": "#8d99ae", "secondary": "#ff5d8f", "arena": "The Hanging Railway",
+			"about": "A young elephant once rode the hanging railway here, didn't care for it, and jumped into the river. She was fine. It's still the club's best transition play." }
+	]
+}

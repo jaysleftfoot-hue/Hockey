@@ -1,0 +1,21 @@
+{
+	"name": "Swiss Cowbell Juniors", "short": "SCJ", "country": "SUI", "kind": "junior",
+	"ages": [15, 20], "level": 39, "games": 40, "playoff_teams": 4,
+	"trophy": "Large Bell",
+	"about": "Everyone comes by train, on time, with an apple. Noise is not allowed after ten or on Sundays, so celebrations are held on Monday.",
+	"sponsors": ["Sunday Rest Patrol", "Apple in the Schoolbag", "Yellow Hiking Signs"],
+	"teams": [
+		{ "id": "LUC", "city": "Lucerne", "name": "Paddlewheelers", "joke": "steamboats on the lake", "primary": "#ff758f", "secondary": "#003049", "arena": "The Wooden Bridge",
+			"about": "The old paddle steamers still cross the lake, full of people photographing the other paddle steamers. The local kids learned to handle a puck by weaving through tour groups." },
+		{ "id": "STG", "city": "St. Gallen", "name": "Butchers", "joke": "never put mustard on the sausage", "primary": "#e1b000", "secondary": "#6a040f", "arena": "The Sausage Stand",
+			"about": "Putting mustard on the local bratwurst is the worst thing you can do in this town. The butchers have a list." },
+		{ "id": "LAN", "city": "Langnau", "name": "Cheesemakers", "joke": "the cheese with the holes", "primary": "#ffd166", "secondary": "#2b2d42", "arena": "The Ripening Cellar",
+			"about": "Round, weighs a hundred kilos, and famous for the holes in it. The coach insists that they are part of the system." },
+		{ "id": "INT", "city": "Interlaken", "name": "Yodelers", "joke": "the Alps", "primary": "#6c584c", "secondary": "#adc178", "arena": "The Alpine Pasture",
+			"about": "You will hear them coming from the next valley, and then from the one after that. On-ice communication is excellent but arrives about two seconds late." },
+		{ "id": "ZER", "city": "Zermatt", "name": "Mountaineers", "joke": "everyone photographs one mountain", "primary": "#3a86ff", "secondary": "#fefefe", "arena": "The Good Angle",
+			"about": "There are no cars, and everyone faces the same way to look at the mountain. The team goes up it slowly, tied together, and plans the way down later." },
+		{ "id": "FRI", "city": "Fribourg", "name": "Bridgekeepers", "joke": "two languages, one river", "primary": "#14213d", "secondary": "#fca311", "arena": "Halle / Salle / Arena",
+			"about": "One bank of the river speaks French and the other German. The coach's talk takes twice as long, and both halves think the other got the better one." }
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"title": "Big modern bowl: two decks, a ring of suites and ribbon displays",
+	"corners": "round",
+	"first_row": 2.2, "first_height": 0.5,
+	"tiers": [
+		{ "rows": 9, "depth": 0.85, "rise": 0.36, "colors": ["primary"], "fill": [0.97, 0.94], "openings": 3, "front": "plain", "front_color": "#15181f" },
+		{ "rows": 7, "depth": 0.86, "rise": 0.46, "gap": 0.4, "lift": 1.95, "colors": ["primary"], "fill": [0.95, 0.9], "ribbon": true, "front": "plain", "front_color": "#15181f" },
+		{ "rows": 10, "depth": 0.86, "rise": 0.56, "gap": 0.6, "lift": 4.7, "colors": ["#3a4150"], "fill": [0.93, 0.8], "suites": 2.6, "suite_color": "#ffcf96", "ribbon": true, "openings": 3, "front": "plain", "front_color": "#12151b" }
+	],
+	"wall": { "material": "plain", "color": "#2a303c", "gap": 3.0, "band": "primary" },
+	"floor": "#3a3d44",
+	"roof": { "shape": "flat", "height": 28.0, "material": "deck", "color": "#4a5262" },
+	"frames": { "style": "grid", "count": 9, "tall": 2.2, "width": 0.2, "color": "#8088a0" },
+	"lights": { "color": "#eef6ff", "columns": 9, "rows": 4, "length": 3.2, "width": 0.6, "drop": 4.0, "power": 5.0 },
+	"scoreboard": { "shape": "wide", "width": 12.0, "height": 4.6, "y": 16.5, "color": "#0e1014" },
+	"banners": { "count": 12, "width": 1.7, "height": 3.0, "drop": 6.0, "where": "ends" },
+	"boards": { "cap": "primary", "kick": "#f5c518" },
+	"house_light": 0.26, "ice_light": 0.8, "crowd_light": 0.32, "tint": "#eaf2ff",
+	"camera": { "height": 11.6, "back": 28.6 },
+	"outside": { "walls": "metal", "wall_color": "#8b96a3", "roof_color": "#5b636e", "roof_overhang": 2.4, "entrance": "atrium", "windows": "curtain", "columns": 0, "sign": "screen", "base_height": 5.0, "base_color": "#3b4048" }
+}

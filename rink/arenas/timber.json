@@ -1,0 +1,20 @@
+{
+	"title": "Northern timber hall: wooden arches over a warm two-level stand",
+	"corners": "cut",
+	"first_row": 2.2, "first_height": 0.6,
+	"tiers": [
+		{ "rows": 8, "depth": 0.88, "rise": 0.42, "seats": "bench", "colors": ["#bf9a6c"], "fill": [0.94, 0.88], "front": "wood", "front_color": "#a8703a" },
+		{ "rows": 6, "depth": 0.9, "rise": 0.5, "gap": -0.6, "lift": 3.7, "sides": ["far", "near"], "seats": "seats", "colors": ["primary"], "fill": [0.92, 0.85], "front": "wood", "front_color": "#b58c60", "columns": true }
+	],
+	"wall": { "material": "wood", "color": "#a88058", "gap": 3.4, "left": "glass", "right": "glass" },
+	"floor": "#5d5145",
+	"roof": { "shape": "barrel", "height": 15.5, "peak": 8.0, "material": "wood", "color": "#b08b62" },
+	"frames": { "style": "arch", "count": 8, "tall": 1.5, "width": 0.55, "color": "#cfa67a", "material": "wood" },
+	"lights": { "color": "#ffe9c4", "columns": 7, "rows": 4, "length": 3.6, "width": 0.4, "drop": 3.4, "power": 5.0 },
+	"scoreboard": { "shape": "cube", "width": 5.0, "height": 2.6, "y": 14.2, "color": "#4a3320" },
+	"banners": { "count": 8, "width": 1.4, "height": 2.6, "drop": 3.0, "where": "ends" },
+	"boards": { "cap": "primary", "kick": "#f5c518" },
+	"house_light": 0.36, "ice_light": 0.85, "crowd_light": 0.34, "tint": "#fff0dc",
+	"camera": { "height": 12.4, "back": 28.4 },
+	"outside": { "walls": "wood", "wall_color": "#a8713c", "roof_color": "#3f4a44", "roof_overhang": 4.0, "entrance": "porch", "windows": "gable", "columns": 8, "sign": "wall", "base_height": 2.0, "base_color": "#77746c" }
+}

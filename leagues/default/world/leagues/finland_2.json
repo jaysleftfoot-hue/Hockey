@@ -1,0 +1,25 @@
+{
+	"name": "Finnish Mitten Juniors", "short": "FMJ", "country": "FIN", "kind": "junior",
+	"ages": [15, 20], "level": 41, "games": 44, "playoff_teams": 4,
+	"trophy": "Wooden Spoon, but Nice",
+	"about": "Practice is outdoors down to minus twenty-five. Below that it is still outdoors, but there is soup.",
+	"sponsors": ["Pea Soup Thursday", "Reflective Vest Outlet", "Grandma's Wool Socks"],
+	"teams": [
+		{ "id": "VAA", "city": "Vaasa", "name": "Flares", "joke": "claims the most sunshine", "primary": "#ffb703", "secondary": "#023047", "arena": "The Bright Side",
+			"about": "Claims more sunshine than anywhere else in Finland, and has the chart to prove it. There are a few dark patches, mostly on defence." },
+		{ "id": "JYV", "city": "Jyväskylä", "name": "Rally", "joke": "rally country", "primary": "#2b9348", "secondary": "#ffffff", "arena": "The Gravel Pit",
+			"about": "In rally country children learn to corner before they learn to talk. They enter the zone sideways, throw up a lot of snow, and don't slow down for the scenery." },
+		{ "id": "HAM", "city": "Hämeenlinna", "name": "Castle Guards", "joke": "the castle, and taking their time", "primary": "#7f4f24", "secondary": "#ffba08", "arena": "The Third Period",
+			"about": "They have guarded the lake castle for seven hundred years and are in no hurry now. Trailing after two periods is part of the plan, which will be explained shortly." },
+		{ "id": "JOE", "city": "Joensuu", "name": "Black Bears", "joke": "bears at the edge of town", "primary": "#3e2723", "secondary": "#e6b89c", "arena": "The Den",
+			"about": "Out here the bears come to the edge of town, and the neighbours come to dinner. Both stay longer than you expected." },
+		{ "id": "LAP", "city": "Lappeenranta", "name": "Sandbaggers", "joke": "the giant sandcastle, and modesty", "primary": "#d4a373", "secondary": "#1d3557", "arena": "The Sandcastle",
+			"about": "Every summer they build a castle from three million kilos of sand, and every autumn they say this year's team won't be much. It always is." },
+		{ "id": "KOT", "city": "Kotka", "name": "Headwinds", "joke": "a windy harbour", "primary": "#48cae4", "secondary": "#03045e", "arena": "Pier Three",
+			"about": "Wherever you are cycling in this harbour town, the wind is against you. The team made it a system, and it only works in one direction." },
+		{ "id": "SEI", "city": "Seinäjoki", "name": "Plainsmen", "joke": "flat fields, and a tango festival", "primary": "#ae2012", "secondary": "#0a0908", "arena": "The Parquet",
+			"about": "A flat town in the fields that is mad about the tango. Two forecheckers, very close, very serious, and nobody smiles." },
+		{ "id": "RAU", "city": "Rauma", "name": "Lacers", "joke": "famous for lace", "primary": "#5e548e", "secondary": "#f8edeb", "arena": "Bobbin Hall",
+			"about": "Famous for fine lace and a dialect no one else understands. The skates are tied beautifully, and nobody knows what the bench is shouting." }
+	]
+}

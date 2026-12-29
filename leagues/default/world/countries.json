@@ -1,0 +1,37 @@
+{
+	"about": "Where players come from. 'share' is a weight: it says how many of the best players a country produces, compared with the others. 'position' is roughly the middle of where its people live, as latitude and longitude. Players from a country without a league of its own play in the closest country that has one. 'names' picks a list from names.json and is the country's own code when left out.",
+	"countries": {
+		"CAN": { "name": "Canada", "share": 41.5, "position": [46.5, -80.0], "regions": {
+			"West": { "share": 36, "cities": ["Vancouver", "Kelowna", "Kamloops", "Prince George", "Calgary", "Edmonton", "Red Deer", "Lethbridge", "Medicine Hat", "Grande Prairie", "Regina", "Moose Jaw", "Swift Current", "Prince Albert", "Yorkton", "Winnipeg", "Brandon", "Dauphin", "Whitehorse", "Yellowknife"] },
+			"Ontario": { "share": 41, "cities": ["Toronto", "Mississauga", "Brampton", "Ottawa", "Hamilton", "London", "Windsor", "Kitchener", "Guelph", "Barrie", "Kingston", "Peterborough", "Oshawa", "Sudbury", "Sault Ste. Marie", "Thunder Bay", "Kenora", "North Bay", "Timmins", "Owen Sound"] },
+			"Quebec": { "share": 16, "names": "CAN-FR", "cities": ["Montreal", "Laval", "Longueuil", "Gatineau", "Sherbrooke", "Trois-Rivières", "Drummondville", "Rimouski", "Chicoutimi", "Val-d'Or", "Rouyn-Noranda", "Baie-Comeau", "Sept-Îles", "Lévis", "Saint-Jérôme"] },
+			"Atlantic": { "share": 7, "cities": ["Halifax", "Dartmouth", "Sydney", "Truro", "Moncton", "Fredericton", "Saint John", "Bathurst", "Charlottetown", "Summerside", "St. John's", "Corner Brook", "Gander"] } } },
+		"USA": { "name": "United States", "share": 28.5, "position": [42.5, -86.0], "cities": ["Minneapolis", "St. Paul", "Duluth", "Edina", "Eden Prairie", "Warroad", "Roseau", "Boston", "Weymouth", "Lowell", "Providence", "New Haven", "Buffalo", "Rochester", "Syracuse", "Long Island", "Detroit", "Livonia", "Ann Arbor", "Grand Rapids", "Marquette", "Chicago", "Naperville", "Madison", "Green Bay", "Pittsburgh", "Philadelphia", "Cherry Hill", "St. Louis", "Denver", "Grand Forks", "Fargo", "Dallas", "Anaheim", "San Jose", "Scottsdale", "Tampa", "Raleigh", "Nashville", "Anchorage"] },
+		"SWE": { "name": "Sweden", "share": 9.7, "position": [58.9, 15.2], "cities": ["Stockholm", "Gothenburg", "Malmö", "Uppsala", "Västerås", "Örebro", "Linköping", "Jönköping", "Gävle", "Sundsvall", "Umeå", "Luleå", "Skellefteå", "Örnsköldsvik", "Östersund", "Kiruna", "Karlstad", "Leksand", "Borås", "Växjö"] },
+		"RUS": { "name": "Russia", "share": 6.0, "position": [56.0, 45.0], "cities": ["Moscow", "Saint Petersburg", "Kazan", "Yekaterinburg", "Chelyabinsk", "Magnitogorsk", "Ufa", "Omsk", "Novosibirsk", "Novokuznetsk", "Nizhny Novgorod", "Yaroslavl", "Cherepovets", "Togliatti", "Perm", "Khabarovsk", "Tyumen", "Voskresensk"] },
+		"FIN": { "name": "Finland", "share": 5.5, "position": [61.8, 25.3], "cities": ["Helsinki", "Espoo", "Vantaa", "Tampere", "Turku", "Oulu", "Jyväskylä", "Lahti", "Kuopio", "Pori", "Rauma", "Hämeenlinna", "Lappeenranta", "Joensuu", "Kouvola", "Mikkeli", "Rovaniemi", "Vaasa"] },
+		"CZE": { "name": "Czechia", "share": 2.8, "position": [49.8, 15.6], "cities": ["Prague", "Brno", "Ostrava", "Plzeň", "Liberec", "Olomouc", "České Budějovice", "Hradec Králové", "Pardubice", "Zlín", "Kladno", "Jihlava", "Třinec", "Litvínov", "Karlovy Vary", "Vsetín"] },
+		"SUI": { "name": "Switzerland", "share": 1.4, "position": [47.0, 8.0], "cities": ["Zürich", "Bern", "Basel", "Geneva", "Lausanne", "Lugano", "Lucerne", "St. Gallen", "Davos", "Zug", "Biel", "Fribourg", "Chur", "Langnau", "La Chaux-de-Fonds"] },
+		"SVK": { "name": "Slovakia", "share": 0.9, "position": [48.7, 19.5], "cities": ["Bratislava", "Košice", "Trenčín", "Nitra", "Poprad", "Banská Bystrica", "Žilina", "Zvolen", "Martin", "Prešov", "Skalica", "Piešťany", "Spišská Nová Ves", "Liptovský Mikuláš"] },
+		"GER": { "name": "Germany", "share": 0.9, "position": [50.9, 9.8], "cities": ["Berlin", "Munich", "Cologne", "Mannheim", "Nuremberg", "Düsseldorf", "Augsburg", "Straubing", "Ingolstadt", "Krefeld", "Hamburg", "Füssen", "Rosenheim", "Landshut", "Garmisch-Partenkirchen", "Dresden"] },
+		"LAT": { "name": "Latvia", "share": 0.8, "position": [56.9, 24.4], "cities": ["Riga", "Daugavpils", "Liepāja", "Jelgava", "Jūrmala", "Ventspils", "Rēzekne", "Valmiera", "Ogre", "Kuldīga"] },
+		"DEN": { "name": "Denmark", "share": 0.6, "position": [55.8, 10.8], "cities": ["Copenhagen", "Aarhus", "Odense", "Aalborg", "Esbjerg", "Herning", "Rødovre", "Frederikshavn"] },
+		"BLR": { "name": "Belarus", "share": 0.5, "position": [53.8, 28.0], "cities": ["Minsk", "Grodno", "Gomel", "Brest", "Vitebsk", "Mogilev"] },
+		"AUT": { "name": "Austria", "names": "GER", "share": 0.3, "position": [47.8, 14.2], "cities": ["Vienna", "Graz", "Linz", "Salzburg", "Innsbruck", "Klagenfurt", "Villach"] },
+		"NOR": { "name": "Norway", "share": 0.25, "position": [60.3, 9.6], "cities": ["Oslo", "Bergen", "Stavanger", "Hamar", "Lillehammer", "Sarpsborg", "Trondheim"] },
+		"FRA": { "name": "France", "share": 0.2, "position": [46.8, 2.9], "cities": ["Grenoble", "Lyon", "Rouen", "Amiens", "Chamonix", "Paris", "Strasbourg"] },
+		"UKR": { "name": "Ukraine", "share": 0.15, "position": [49.1, 31.4], "cities": ["Kyiv", "Kharkiv", "Lviv", "Odesa", "Dnipro"] },
+		"SLO": { "name": "Slovenia", "share": 0.1, "position": [46.1, 14.8], "cities": ["Ljubljana", "Jesenice", "Maribor", "Bled"] },
+		"GBR": { "name": "Great Britain", "share": 0.1, "position": [53.0, -1.8], "cities": ["Belfast", "Cardiff", "Sheffield", "Nottingham", "Coventry", "Dundee", "Glasgow"] },
+		"KAZ": { "name": "Kazakhstan", "share": 0.1, "position": [48.0, 71.0], "cities": ["Astana", "Almaty", "Karaganda", "Oskemen"] },
+		"ITA": { "name": "Italy", "share": 0.08, "position": [44.5, 10.8], "cities": ["Bolzano", "Milan", "Turin", "Bruneck", "Asiago"] },
+		"HUN": { "name": "Hungary", "share": 0.08, "position": [47.3, 19.3], "cities": ["Budapest", "Székesfehérvár", "Debrecen", "Miskolc"] },
+		"POL": { "name": "Poland", "share": 0.08, "position": [51.8, 19.3], "cities": ["Katowice", "Kraków", "Gdańsk", "Nowy Targ", "Tychy"] },
+		"EST": { "name": "Estonia", "share": 0.05, "position": [58.9, 25.5], "cities": ["Tallinn", "Narva", "Tartu"] },
+		"LTU": { "name": "Lithuania", "share": 0.05, "position": [55.2, 23.9], "cities": ["Vilnius", "Kaunas", "Elektrėnai"] },
+		"NED": { "name": "Netherlands", "share": 0.05, "position": [52.1, 5.2], "cities": ["Tilburg", "Heerenveen", "The Hague", "Utrecht"] },
+		"JPN": { "name": "Japan", "share": 0.04, "position": [36.0, 138.0], "cities": ["Tomakomai", "Sapporo", "Kushiro", "Nikko", "Tokyo"] },
+		"KOR": { "name": "South Korea", "share": 0.03, "position": [36.6, 127.6], "cities": ["Seoul", "Anyang", "Gangneung"] },
+		"AUS": { "name": "Australia", "share": 0.03, "position": [-32.7, 146.8], "cities": ["Sydney", "Melbourne", "Newcastle"] }
+	}
+}

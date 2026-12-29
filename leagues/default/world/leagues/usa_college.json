@@ -1,0 +1,29 @@
+{
+	"name": "American College Hockey Conference", "short": "ACHC", "country": "USA", "kind": "college",
+	"ages": [18, 23], "level": 49, "games": 36, "playoff_teams": 8, "imports": 0.3,
+	"trophy": "Endowment Bowl",
+	"about": "Student athletes, in that order, according to a brochure that cost more than the library. Tuition covers everything except tuition.",
+	"sponsors": ["Lifelong Loan Servicing", "Used Textbook Pawn", "Unpaid Internships Plus", "Futon World"],
+	"teams": [
+		{ "id": "ANN", "city": "Ann Arbor", "name": "Tailgaters", "joke": "football parking lots", "school": "Great Lakes Polytechnic", "primary": "#0b2e59", "secondary": "#f6b817", "arena": "Lot C",
+			"about": "Great Lakes Polytechnic built a stadium for 100,000 people to watch football and a rink for whoever got lost on the way. The parking lot outdraws both." },
+		{ "id": "MAD", "city": "Madison", "name": "Bubblers", "joke": "what locals call a drinking fountain", "school": "Dairyland State College", "primary": "#b01e28", "secondary": "#dfeaf2", "arena": "The Fountain",
+			"about": "Dairyland State will fail any student who calls it a drinking fountain. Named for something that sprays water in your face when you only wanted a little." },
+		{ "id": "GRF", "city": "Grand Forks", "name": "Tridents", "joke": "the points of a fork", "school": "Red River Agricultural and Mechanical", "primary": "#0f6b4a", "secondary": "#e2e2e2", "arena": "The Cutlery Drawer",
+			"about": "Four sharp lines and a very flat handle. Students choose the school for the hockey and stay because the car won't start." },
+		{ "id": "BUR", "city": "Burlington", "name": "Sapsuckers", "joke": "a real woodpecker, and maple sap", "school": "Green Mountain Institute of Syrup", "primary": "#5a7d2b", "secondary": "#c8102e", "arena": "The Sugar Shack",
+			"about": "A real bird, a local industry and an accurate description of what a small pancake breakfast costs here. All sticks are made from ethically raised maple." },
+		{ "id": "CAM", "city": "Cambridge", "name": "Scholars", "joke": "famous people who quit school there", "school": "Institute of Impressive Things", "primary": "#7a1f2b", "secondary": "#c9c9c9", "arena": "The Garage",
+			"about": "The first team in history to ask for more homework. The best ones leave after two years to start a company, and the company is an app that finds you a different app." },
+		{ "id": "HOU", "city": "Houghton", "name": "Drifters", "joke": "eight metres of snow", "school": "Copper Country Technical", "primary": "#3a3a3a", "secondary": "#ffcf33", "arena": "The Second-Floor Entrance",
+			"about": "Eight metres of snow a year. Freshmen are issued a map, a shovel and a flag on a tall stick. The parking lot is found again in May." },
+		{ "id": "NEW", "city": "New Haven", "name": "Bluebloods", "joke": "getting in because grandfather did", "school": "Old Elm University", "primary": "#1d2f5f", "secondary": "#d4af37", "arena": "Grandfather Hall",
+			"about": "Every player earned his place on the team, as did his father, his grandfather and the building. Tryouts are held by letter of introduction." },
+		{ "id": "COL", "city": "Colorado Springs", "name": "Climbers", "joke": "altitude", "school": "Front Range College", "primary": "#8c2f39", "secondary": "#89c2d9", "arena": "The Upper Deck",
+			"about": "Two kilometres above sea level, and they would like to tell you about their weekend. Visitors run out of air in the second period and out of small talk about hiking in the first." },
+		{ "id": "LOW", "city": "Lowell", "name": "Weavers", "joke": "textile mills", "school": "Merrimack Valley Textile College", "primary": "#334e68", "secondary": "#f0b429", "arena": "Mill No. 6",
+			"about": "The mills closed and became lofts, then studios, then lofts for people who miss the studios. The team still weaves through the neutral zone and hangs on by a thread." },
+		{ "id": "STC", "city": "St. Cloud", "name": "Thunderheads", "joke": "the weather is in the name", "school": "Granite City Normal College", "primary": "#5c677d", "secondary": "#f8f9fa", "arena": "The Partly Cloudy Center",
+			"about": "Tall, dark and visible from three counties away. The team has never seen the sun set, only the sky give up." }
+	]
+}

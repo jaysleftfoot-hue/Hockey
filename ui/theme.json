@@ -1,0 +1,36 @@
+{
+	"_help": [
+		"The colors of the menus. To change them, press 'Open theme folder' in Settings and edit the theme.json there.",
+		"Colors are written like #rrggbb. Leave one out, or delete it, to get the game's own color.",
+		"background: behind everything. panel: boxes and tables. stripe: every second table row. raised: buttons. line: thin lines.",
+		"text: normal writing. muted: headings and less important writing. accent: links, selected rows and the keyboard focus.",
+		"go: the Continue button. good, warning, bad: messages.",
+		"ratings: the color of a player's rating, from the highest down. 'from' is the lowest rating that gets the color.",
+		"replay_tag, replay_panel, replay_wipe: the word REPLAY, the box with the scorer, and the light stripes of the wipe in a match.",
+		"The bar at the top and the main buttons take your team's colors by themselves, unless team_bar is false."
+	],
+	"background": "#070a0f",
+	"panel": "#0f151e",
+	"stripe": "#151d28",
+	"raised": "#222d3b",
+	"line": "#2b3747",
+	"text": "#eef3f9",
+	"muted": "#a3b2c4",
+	"accent": "#7fd0f5",
+	"go": "#ffb52e",
+	"good": "#74dd98",
+	"warning": "#ffa264",
+	"bad": "#ff8d86",
+	"replay_tag": "#e2f04a",
+	"replay_panel": "#0f151e",
+	"replay_wipe": "#f4f7fb",
+	"team_bar": true,
+	"ratings": [
+		{ "from": 85, "color": "#7ddcff" },
+		{ "from": 77, "color": "#63db94" },
+		{ "from": 69, "color": "#c5dd62" },
+		{ "from": 61, "color": "#f3cc5c" },
+		{ "from": 52, "color": "#f3a266" },
+		{ "from": 0, "color": "#ec8580" }
+	]
+}
